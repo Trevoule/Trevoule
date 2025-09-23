@@ -1,13 +1,9 @@
 # Wladyslaw Reginiewicz | Senior Frontend developer :computer: 
 Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25">
 
-:atom: **I’m interested in** the modern Frontend, Backend Development and Ai
+:atom: **I’m interested in** building smooth, user-friendly web apps using React, Next.js, and TypeScript for responsive, accessible front-ends 🌐. I also enjoy back-end work, creating reliable APIs and services to power apps end-to-end ⚙️.
 
-🌱 **I’m currently learning:** Node.js, Nest.js, and LLMs
-
-Passionate about crafting seamless user experiences through modern Front-end Development, leveraging React, Next.js, and TypeScript to build responsive, accessible, and performant web applications. 
-
-Currently digging deeper into Node.js and Nest.js, learning how to use its structure to write clean, scalable back-end code with TypeScript. Getting hands-on with databases like MongoDB and PostgreSQL, figuring out how to design efficient schemas and optimize queries for real-world apps. On the cloud infrastructure side, I’m diving into AWS and Docker, learning to deploy and manage scalable apps with services like EC2, S3, and Kubernetes. Playing around with AI and LLMs to optimize development experience.
+🌱 **I’m currently learning:** Node.js and Nest.js skills to write clean, scalable back-end code with TypeScript 🚀. I’m also working with MongoDB and PostgreSQL to design efficient databases and optimize queries 📊. On the cloud side, I’m exploring AWS and Docker to deploy apps using EC2, S3, and Kubernetes ☁️. Plus, I’m tinkering with AI and LLMs to streamline development 🤖.
 
 📬 **How to reach me:**
 
