@@ -1,4 +1,4 @@
-# Wladyslaw Reginiewicz | Front-end developer :computer: 
+# Wladyslaw Reginiewicz | Senior Frontend developer :computer: 
 Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25">
 
 :atom: **I’m interested in** the modern Frontend, Back-end Development and Ai :atom:
